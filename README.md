@@ -3,7 +3,7 @@
 
 My Arch Linux + Hyprland setup: a floating Waybar, SwayNC notifications, Rofi, Kitty with Fish and the Tide prompt, plus the usual terminal toys (fastfetch, cava, cmatrix).
 
-![screenshot](assets/rice.png)
+![screenshot](rice.png)
 
 ## What's inside
 
