@@ -50,7 +50,7 @@ My Arch Linux + Hyprland setup: a floating Waybar, SwayNC notifications, Rofi, K
 ## Install
 
 ```bash
-git clone https://github.com/<your-user>/dotfiles.git
+git clone https://github.com/not-maqis/dotfiles.git
 cd dotfiles
 ./install.sh
 ```
